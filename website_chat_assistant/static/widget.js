@@ -43,8 +43,9 @@
       ".mcw-bot{background:#fff;color:#111;border:1px solid #e5e7eb}" +
       ".mcw-user{background:" + color + ";color:#fff;margin-left:auto}" +
       ".mcw-bot a{color:" + color + "}" +
-      "#mcw-form{display:flex;border-top:1px solid #e5e7eb}" +
-      "#mcw-in{flex:1;border:0;padding:12px;font-size:14px;outline:none}" +
+      "#mcw-form{display:flex;border-top:1px solid #e5e7eb;background:#fff}" +
+      "#mcw-in{flex:1;border:0;padding:12px;font-size:14px;outline:none;background:#fff!important;color:#111827!important;caret-color:" + color + "!important}" +
+      "#mcw-in::placeholder{color:#6b7280!important;opacity:1!important}" +
       "#mcw-send{border:0;background:none;color:" + color + ";font-weight:600;padding:0 16px;cursor:pointer}";
     document.head.appendChild(style);
 

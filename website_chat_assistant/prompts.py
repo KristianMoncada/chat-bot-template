@@ -1,7 +1,7 @@
 """Build the system prompt: the assistant's job description.
 
 It's made from the client config, so every client gets a prompt with their own
-business name, tone and rules. FAQs aren't pasted in here; Claude looks them up
+business name, tone and rules. FAQs aren't pasted in here; Gemini looks them up
 with the search_faqs tool, which keeps the prompt short even with 100 FAQs.
 """
 

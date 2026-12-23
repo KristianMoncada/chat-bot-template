@@ -1,7 +1,7 @@
 """A tiny rate limiter.
 
 The chat endpoint is public, and every message costs the client a little money on
-their Claude account. This stops one person (one IP address) from sending hundreds
+their Gemini account. This stops one person (one IP address) from sending hundreds
 of messages. It keeps counts in memory, which is fine for a single small server.
 """
 
