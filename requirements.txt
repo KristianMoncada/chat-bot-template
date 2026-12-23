@@ -1,0 +1,5 @@
+google-genai>=1.0.0     # official Gemini SDK (includes automatic function calling)
+fastapi>=0.115          # web framework for the /chat API
+uvicorn[standard]>=0.30 # the server that runs FastAPI
+python-dotenv>=1.0      # reads your .env file
+pyyaml>=6.0             # reads client_config.yaml

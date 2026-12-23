@@ -1,0 +1,61 @@
+# ============================================================
+# CLIENT CONFIG: the ONLY file you edit for a new client.
+# Copy this file, fill in the client's details, and point
+# CLIENT_CONFIG in .env at it. No code changes needed.
+# ============================================================
+
+business:
+  name: Bright Smile Dental
+  type: dental office            # helps the assistant sound right
+  phone: "(555) 123-4567"
+  email: hello@brightsmile.example
+  address: "123 Main St, Springfield, NJ 07081"
+  website: https://brightsmile.example
+  timezone: America/New_York
+  services:
+    - Cleanings and checkups
+    - Teeth whitening
+    - Fillings and crowns
+    - Invisalign
+    - Emergency visits
+
+hours:
+  Monday: "8:00 AM - 5:00 PM"
+  Tuesday: "8:00 AM - 5:00 PM"
+  Wednesday: "8:00 AM - 7:00 PM"
+  Thursday: "8:00 AM - 5:00 PM"
+  Friday: "8:00 AM - 2:00 PM"
+  Saturday: Closed
+  Sunday: Closed
+
+booking:
+  link: https://calendly.com/brightsmile/appointment
+  note: "New patients should arrive 15 minutes early."
+
+faqs:
+  - question: Do you take insurance?
+    answer: We accept most PPO plans, including Delta Dental, Cigna, Aetna and MetLife. We don't accept HMO plans.
+  - question: How much is a cleaning without insurance?
+    answer: A standard cleaning and exam is $150 for new patients without insurance, including X-rays.
+  - question: Do you see kids?
+    answer: Yes, we see patients ages 3 and up.
+  - question: Is there parking?
+    answer: Yes, free parking is behind the building.
+  - question: What if I have a dental emergency?
+    answer: Call us right away at (555) 123-4567. We keep same-day slots open for emergencies.
+
+# How the chat bubble looks and talks
+assistant:
+  name: Sunny                    # the assistant's name in the chat window
+  greeting: "Hi! I'm Sunny, Bright Smile Dental's assistant. How can I help you today?"
+  brand_color: "#1E6FD9"
+  tone: warm, friendly and brief
+  extra_rules:                   # anything special for this client (optional)
+    - Never give medical or dental diagnoses. Suggest booking a visit instead.
+    - Don't quote prices other than the ones in the FAQs.
+
+# Websites allowed to embed this chat (the client's domain + localhost for testing)
+allowed_origins:
+  - https://brightsmile.example
+  - http://localhost:8000
+  - http://127.0.0.1:8000
